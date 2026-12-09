@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Mohid Shaikh — Frontend Developer &amp; AI Automation | Pune</title>
+    <meta name="description" content="Pune-based frontend developer Mohid Shaikh builds motion-first websites with GSAP and AI automations with n8n. Open to internships, freelance and full-time.">
+    <link rel="canonical" href="https://mohidshaikh.tech/">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="author" content="Mohid Shaikh">
+    <meta name="theme-color" content="#F4EDE4">
+    <meta name="color-scheme" content="light">
+
+    <!-- Icons -->
+    <link rel="icon" href="favicon.ico" sizes="48x48">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Mohid Shaikh">
+    <meta property="og:locale" content="en_IN">
+    <meta property="og:title" content="Mohid Shaikh — Frontend Developer &amp; AI Automation | Pune">
+    <meta property="og:description" content="Pune-based frontend developer Mohid Shaikh builds motion-first websites with GSAP and AI automations with n8n. Open to internships, freelance and full-time.">
+    <meta property="og:url" content="https://mohidshaikh.tech/">
+    <meta property="og:image" content="https://mohidshaikh.tech/og-image.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Mohid Shaikh — Frontend Developer. Motion-first websites and AI automations. mohidshaikh.tech">
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@MohidShaikh3417">
+    <meta name="twitter:creator" content="@MohidShaikh3417">
+    <meta name="twitter:title" content="Mohid Shaikh — Frontend Developer &amp; AI Automation | Pune">
+    <meta name="twitter:description" content="Pune-based frontend developer Mohid Shaikh builds motion-first websites with GSAP and AI automations with n8n. Open to internships, freelance and full-time.">
+    <meta name="twitter:image" content="https://mohidshaikh.tech/og-image.jpg">
+    <meta name="twitter:image:alt" content="Mohid Shaikh — Frontend Developer. Motion-first websites and AI automations.">
+
+    <!-- Structured data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://mohidshaikh.tech/#person",
+          "name": "Mohid Shaikh",
+          "jobTitle": "Frontend Developer",
+          "description": "Frontend developer building motion-first websites and AI automations.",
+          "url": "https://mohidshaikh.tech/",
+          "image": "https://mohidshaikh.tech/og-image.jpg",
+          "email": "mailto:mueedshaikh3417@gmail.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Pune",
+            "addressRegion": "Maharashtra",
+            "addressCountry": "IN"
+          },
+          "sameAs": [
+            "https://github.com/mohidShaikh786",
+            "https://www.linkedin.com/in/mohid-shaikh-dev",
+            "https://www.instagram.com/mohid_shaikh.dev/",
+            "https://x.com/MohidShaikh3417"
+          ],
+          "knowsAbout": ["HTML", "CSS", "JavaScript", "GSAP", "ScrollTrigger", "Web animation", "Frontend development", "Responsive web design", "n8n", "AI automation"]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://mohidshaikh.tech/#website",
+          "url": "https://mohidshaikh.tech/",
+          "name": "Mohid Shaikh",
+          "inLanguage": "en-IN",
+          "publisher": { "@id": "https://mohidshaikh.tech/#person" }
+        }
+      ]
+    }
+    </script>
+
+    <link rel="preload" href="fonts/infusive.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="hero-photo-soft.jpg" as="image" fetchpriority="high">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <!-- UI fonts (Caveat removed: unused) -->
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Archivo+Black&display=swap" rel="stylesheet">
+    <!-- Loader greetings only: 700 weight, subset to the six greeting words -->
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700&amp;family=Noto+Sans+Arabic:wght@700&amp;family=Noto+Sans+Devanagari:wght@700&amp;text=%D8%B3%D9%84%D8%A7%D9%85%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87HolaeBnjur&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style2.css">
+</head>
+
+<body>
+    <!-- Custom Cursor: 3-Disc Chain (Black -> White -> Red) -->
+    <div id="custom-cursor" aria-hidden="true">
+        <div class="cursor-disc-3" aria-hidden="true"></div>
+        <div class="cursor-disc-2" aria-hidden="true"></div>
+        <div class="cursor-disc-wrap" aria-hidden="true">
+            <div class="cursor-disc" aria-hidden="true"></div>
+            <span class="cursor-view-label">View</span>
+        </div>
+    </div>
+
+    <!-- Background Ambient Animation Layer -->
+    <div id="bg-animation">
+        <div class="gradient-blob blob-1"></div>
+        <div class="gradient-blob blob-2"></div>
+        <div class="gradient-blob blob-3"></div>
+        <canvas id="particle-canvas"></canvas>
+    </div>
+
+    <!-- Left Fixed Social Bar -->
+    <div id="social-bar">
+        <a href="https://github.com/mohidShaikh786" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub"
+            data-magnetic>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+            </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/mohid-shaikh-dev" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn"
+            data-magnetic>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+            </svg>
+        </a>
+        <a href="https://www.instagram.com/mohid_shaikh.dev/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram"
+            data-magnetic>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+            </svg>
+        </a>
+        <div class="social-line"></div>
+    </div>
+
+    <!-- Fixed Top Navigation -->
+    <div id="nav">
+        <button id="menu-open-btn" class="menu-pill-btn" aria-label="Open menu">
+            <span class="menu-pill-text">MENU</span>
+        </button>
+        <a href="#home" class="nav-logo" aria-label="Mohid Shaikh — home">
+            <span class="nav-logo-ring" aria-hidden="true"></span>
+            <span class="nav-logo-mark" aria-hidden="true"><span class="nav-logo-l"><span class="nav-logo-roll" data-l="M">M</span></span><span class="nav-logo-l"><span class="nav-logo-roll" data-l="S">S</span></span><span class="nav-logo-dot"></span></span>
+        </a>
+    </div>
+
+    <div id="main">
+        <div id="loader">
+            <div class="greeting-wrap" id="greetingWrap"></div>
+            <div id="whatsapp-loader">
+                <div id="counter">
+                    <h2>0%</h2>
+                </div>
+                <div class="progress-bar-container">
+                    <div class="progress-bar"></div>
+                </div>
+            </div>
+        </div>
+        <div id="green"></div>
+        <div id="home">
+            <!-- Hero Photo: Single Background Layer -->
+            <div class="hero-photo-wrap" aria-hidden="true">
+                <div class="hero-photo-layer hero-photo-backdrop"></div>
+            </div>
+            <!-- Hero '+' Grid + Cursor Halo -->
+            <div class="hero-grid" aria-hidden="true">
+                <div class="hero-grid-layer hero-grid-base"></div>
+                <div class="hero-grid-layer hero-grid-flare"></div>
+            </div>
+            <div class="raw">
+                <h1 class="hero-title"><span class="sr-only">Mohid Shaikh, </span>Creative<span class="sr-only"> Developer</span></h1>
+                <div class="text">
+                    <h5>CURRENTLY AVAILABLE for </h5>
+                    <h5>Freelance / Full time</h5>
+                </div>
+                <div class="text">
+                    <h5>my time is yours</h5>
+                </div>
+            </div>
+            <div class="row">
+                <div class="hero-h1b" aria-hidden="true">Developer</div>
+            </div>
+            <!-- Hero Skills Infinite Marquee -->
+            <div class="hero-marquee" aria-hidden="true">
+                <div class="marquee-track">
+                    <div class="marquee-group">
+                        <span class="marquee-star" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 1Q13.6 10.4 23 12Q13.6 13.6 12 23Q10.4 13.6 1 12Q10.4 10.4 12 1Z" fill="currentColor"/></svg></span>
+                        <span class="marquee-word">AI INTEGRATION</span>
+                        <span class="marquee-star" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 1Q13.6 10.4 23 12Q13.6 13.6 12 23Q10.4 13.6 1 12Q10.4 10.4 12 1Z" fill="currentColor"/></svg></span>
+                        <span class="marquee-word">UI/UX</span>
+                        <span class="marquee-star" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 1Q13.6 10.4 23 12Q13.6 13.6 12 23Q10.4 13.6 1 12Q10.4 10.4 12 1Z" fill="currentColor"/></svg></span>
+                        <span class="marquee-word">REACT</span>
+                        <span class="marquee-star" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 1Q13.6 10.4 23 12Q13.6 13.6 12 23Q10.4 13.6 1 12Q10.4 10.4 12 1Z" fill="currentColor"/></svg></span>
+                        <span class="marquee-word">N8N</span>
+                        <span class="marquee-star marquee-star-outline" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 1Q13.6 10.4 23 12Q13.6 13.6 12 23Q10.4 13.6 1 12Q10.4 10.4 12 1Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></span>
+                        <span class="marquee-star" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 1Q13.6 10.4 23 12Q13.6 13.6 12 23Q10.4 13.6 1 12Q10.4 10.4 12 1Z" fill="currentColor"/></svg></span>
+                        <span class="marquee-word">AI INTEGRATION</span>
+                        <span class="marquee-star" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 1Q13.6 10.4 23 12Q13.6 13.6 12 23Q10.4 13.6 1 12Q10.4 10.4 12 1Z" fill="currentColor"/></svg></span>
+                        <span class="marquee-word">UI/UX</span>
+                        <span class="marquee-star" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 1Q13.6 10.4 23 12Q13.6 13.6 12 23Q10.4 13.6 1 12Q10.4 10.4 12 1Z" fill="currentColor"/></svg></span>
+                        <span class="marquee-word">REACT</span>
+                        <span class="marquee-star" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 1Q13.6 10.4 23 12Q13.6 13.6 12 23Q10.4 13.6 1 12Q10.4 10.4 12 1Z" fill="currentColor"/></svg></span>
+                        <span class="marquee-word">N8N</span>
+                        <span class="marquee-star marquee-star-outline" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 1Q13.6 10.4 23 12Q13.6 13.6 12 23Q10.4 13.6 1 12Q10.4 10.4 12 1Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></span>
+                    </div>
+                    <div class="marquee-group" aria-hidden="true">
+                        <span class="marquee-star" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 1Q13.6 10.4 23 12Q13.6 13.6 12 23Q10.4 13.6 1 12Q10.4 10.4 12 1Z" fill="currentColor"/></svg></span>
+                        <span class="marquee-word">AI INTEGRATION</span>
+                        <span class="marquee-star" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 1Q13.6 10.4 23 12Q13.6 13.6 12 23Q10.4 13.6 1 12Q10.4 10.4 12 1Z" fill="currentColor"/></svg></span>
+                        <span class="marquee-word">UI/UX</span>
+                        <span class="marquee-star" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 1Q13.6 10.4 23 12Q13.6 13.6 12 23Q10.4 13.6 1 12Q10.4 10.4 12 1Z" fill="currentColor"/></svg></span>
+                        <span class="marquee-word">REACT</span>
+                        <span class="marquee-star" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 1Q13.6 10.4 23 12Q13.6 13.6 12 23Q10.4 13.6 1 12Q10.4 10.4 12 1Z" fill="currentColor"/></svg></span>
+                        <span class="marquee-word">N8N</span>
+                        <span class="marquee-star marquee-star-outline" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 1Q13.6 10.4 23 12Q13.6 13.6 12 23Q10.4 13.6 1 12Q10.4 10.4 12 1Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></span>
+                        <span class="marquee-star" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 1Q13.6 10.4 23 12Q13.6 13.6 12 23Q10.4 13.6 1 12Q10.4 10.4 12 1Z" fill="currentColor"/></svg></span>
+                        <span class="marquee-word">AI INTEGRATION</span>
+                        <span class="marquee-star" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 1Q13.6 10.4 23 12Q13.6 13.6 12 23Q10.4 13.6 1 12Q10.4 10.4 12 1Z" fill="currentColor"/></svg></span>
+                        <span class="marquee-word">UI/UX</span>
+                        <span class="marquee-star" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 1Q13.6 10.4 23 12Q13.6 13.6 12 23Q10.4 13.6 1 12Q10.4 10.4 12 1Z" fill="currentColor"/></svg></span>
+                        <span class="marquee-word">REACT</span>
+                        <span class="marquee-star" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 1Q13.6 10.4 23 12Q13.6 13.6 12 23Q10.4 13.6 1 12Q10.4 10.4 12 1Z" fill="currentColor"/></svg></span>
+                        <span class="marquee-word">N8N</span>
+                        <span class="marquee-star marquee-star-outline" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 1Q13.6 10.4 23 12Q13.6 13.6 12 23Q10.4 13.6 1 12Q10.4 10.4 12 1Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></span>
+                    </div>
+                </div>
+            </div>
+            <p class="hero-tagline"><span class="tagline-line"><span class="tagline-line-inner">I DESIGN IMMERSIVE WEB EXPERIENCES THAT</span></span> <span class="tagline-line"><span class="tagline-line-inner">HOOKS IN ONE SCROLL</span></span></p>
+        </div>
+            <!-- Approach & Vision Section -->
+            <section id="approach-vision" aria-label="Approach and Vision">
+                <div class="section-grid section-grid--light" aria-hidden="true">
+                    <div class="section-grid-base"></div>
+                </div>
+                <div class="approach-container">
+                    <div class="approach-label">✦ APPROACH &amp; VISION</div>
+                    <h2 class="site-title approach-statement">GOOD <span class="approach-accent">IDEAS</span> DESERVE MORE THAN A <span class="approach-accent">WEBSITE</span> THEY DESERVE IMMERSIVE <span class="approach-accent">EXPERIENCES</span>, ENGINEERED TO CAPTIVATE AND MOVE PEOPLE <span class="approach-accent">FORWARD.</span></h2>
+                </div>
+            </section>
+
+            <!-- Services & Toolkit Section -->
+            <section id="services-toolkit" aria-label="Services and Toolkit">
+                <div class="section-grid section-grid--light" aria-hidden="true">
+                    <div class="section-grid-base"></div>
+                </div>
+                <div class="services-container">
+                    <div class="services-label">✦ SERVICES &amp; TOOLKIT</div>
+                    <div class="services-title-mask">
+                        <h2 class="site-title services-title">INTERFACES<span class="services-period" aria-hidden="true"></span></h2>
+                    </div>
+                    <div class="services-desc-mask">
+                        <p class="services-desc"><strong>Interfaces.</strong> Production UI in React, Vue and Next/Nuxt typed end to end, accessible by default, animated with restraint. Design systems, component libraries, and scroll-tied motion that ships at 60 fps.</p>
+                    </div>
+                    <div class="skill-heading-wrap">
+                        <div class="skill-heading-mask">
+                            <div class="skill-heading">UI/UX</div>
+                        </div>
+                        <div class="skill-arrow" aria-hidden="true">
+                            <svg width="14" height="18" viewBox="0 0 20 30" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="10" y1="2" x2="10" y2="27"></line>
+                                <polyline points="4 21 10 27 16 21"></polyline>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="services-divider" aria-hidden="true"></div>
+                    <div class="toolkit-wheel-stage" aria-label="Service technologies strip">
+                        <div class="toolkit-wheel-track" role="list" aria-label="Service technologies">
+                            <div class="toolkit-col is-focused is-zone-start" role="listitem" data-tech-index="0"><span class="toolkit-col-label"><span class="toolkit-col-text">Next.js</span><span class="toolkit-focus-star" aria-hidden="true">✦</span></span></div>
+                            <div class="toolkit-col" role="listitem" data-tech-index="1"><span class="toolkit-col-label"><span class="toolkit-col-text">React</span><span class="toolkit-focus-star" aria-hidden="true">✦</span></span></div>
+                            <div class="toolkit-col is-zone-end" role="listitem" data-tech-index="2"><span class="toolkit-col-label"><span class="toolkit-col-text">Vue</span><span class="toolkit-focus-star" aria-hidden="true">✦</span></span></div>
+                            <div class="toolkit-col" role="listitem" data-tech-index="3"><span class="toolkit-col-label"><span class="toolkit-col-text">Node.js</span><span class="toolkit-focus-star" aria-hidden="true">✦</span></span></div>
+                            <div class="toolkit-col" role="listitem" data-tech-index="4"><span class="toolkit-col-label"><span class="toolkit-col-text">n8n</span><span class="toolkit-focus-star" aria-hidden="true">✦</span></span></div>
+                            <div class="toolkit-col is-zone-end" role="listitem" data-tech-index="5"><span class="toolkit-col-label"><span class="toolkit-col-text">JavaScript</span><span class="toolkit-focus-star" aria-hidden="true">✦</span></span></div>
+                            <div class="toolkit-col" role="listitem" data-tech-index="6"><span class="toolkit-col-label"><span class="toolkit-col-text">GitHub</span><span class="toolkit-focus-star" aria-hidden="true">✦</span></span></div>
+                            <div class="toolkit-col" role="listitem" data-tech-index="7"><span class="toolkit-col-label"><span class="toolkit-col-text">HTML</span><span class="toolkit-focus-star" aria-hidden="true">✦</span></span></div>
+                            <div class="toolkit-col is-zone-end" role="listitem" data-tech-index="8"><span class="toolkit-col-label"><span class="toolkit-col-text">CSS</span><span class="toolkit-focus-star" aria-hidden="true">✦</span></span></div>
+                            <div class="toolkit-col" role="listitem" data-tech-index="9"><span class="toolkit-col-label"><span class="toolkit-col-text">TypeScript</span><span class="toolkit-focus-star" aria-hidden="true">✦</span></span></div>
+                            <div class="toolkit-col" role="listitem" data-tech-index="10"><span class="toolkit-col-label"><span class="toolkit-col-text">Tailwind</span><span class="toolkit-focus-star" aria-hidden="true">✦</span></span></div>
+                            <div class="toolkit-col is-zone-end" role="listitem" data-tech-index="11"><span class="toolkit-col-label"><span class="toolkit-col-text">GSAP</span><span class="toolkit-focus-star" aria-hidden="true">✦</span></span></div>
+                        </div>
+                    </div>
+                    <div class="services-bottom-strip" aria-hidden="true"></div>
+                </div>
+            </section>
+
+            <!-- About Section — "ABOUT ME." -->
+            <section id="about" aria-label="About Me">
+                <div class="section-grid section-grid--light" aria-hidden="true">
+                    <div class="section-grid-base"></div>
+                </div>
+                <div class="about-container">
+                    <div class="about-label">✦ ABOUT ME</div>
+                    <div class="about-title-mask">
+                        <h2 class="site-title about-title">ABOUT ME<span class="about-period" aria-hidden="true"></span></h2>
+                    </div>
+                    <p class="about-bio"><strong>I am Mohid Shaikh, a website developer.</strong><br>I craft immersive web experiences that feel alive with every scroll.</p>
+                    <div class="about-divider" aria-hidden="true"></div>
+                    <dl class="about-facts">
+                        <div class="about-fact-row">
+                            <dt>NAME</dt>
+                            <dd>
+                                <span class="about-fact-value">Mohid Shaikh</span>
+                            </dd>
+                        </div>
+                        <div class="about-fact-row">
+                            <dt>ROLE</dt>
+                            <dd>
+                                <span class="about-fact-value">Website Developer</span>
+                            </dd>
+                        </div>
+                        <div class="about-fact-row">
+                            <dt>STATUS</dt>
+                            <dd>
+                                <span class="about-fact-value">Full-time</span>
+                                <span class="about-fact-sub">Builds independently</span>
+                            </dd>
+                        </div>
+                        <div class="about-fact-row">
+                            <dt>STACK</dt>
+                            <dd>
+                                <span class="about-fact-value">Frontend &amp; Backend Developer</span>
+                            </dd>
+                        </div>
+                        <div class="about-fact-row">
+                            <dt>BUILDING</dt>
+                            <dd>
+                                <span class="about-fact-value">cmntToDm</span>
+                                <span class="about-fact-sub">Ships real things, not mockups.</span>
+                            </dd>
+                        </div>
+                        <div class="about-fact-row">
+                            <dt>BASED IN</dt>
+                            <dd>
+                                <span class="about-fact-value">India, Maharashtra</span>
+                                <span class="about-fact-sub">Working worldwide</span>
+                            </dd>
+                        </div>
+                    </dl>
+                </div>
+            </section>
+
+            <!-- Education Section — Reference-Format Card -->
+            <section id="education" aria-label="Education">
+                <div class="section-grid section-grid--light" aria-hidden="true">
+                    <div class="section-grid-base"></div>
+                </div>
+                <div class="edu-container">
+                    <div class="edu-label">✦ EDUCATION</div>
+                    <article class="edu-card">
+                        <div class="edu-card-top">
+                            <span class="edu-date">2022 → 2025</span>
+                            <span class="edu-pill">Degree</span>
+                        </div>
+                        <h2 class="edu-title">Bachelor, Computer Science</h2>
+                        <div class="edu-meta">
+                            <span class="edu-institution">EKNATH SITARAM DIVEKAR COLLEGE</span>
+                            <span class="edu-status">COMPLETED</span>
+                        </div>
+                        <div class="edu-bullets">
+                            <ul class="edu-bullets-col">
+                                <li><span class="edu-diamond" aria-hidden="true">◇</span><span>Full-time B.Sc. in Computer Science</span></li>
+                                <li><span class="edu-diamond" aria-hidden="true">◇</span><span>Graduated with B+ grade</span></li>
+                            </ul>
+                            <ul class="edu-bullets-col">
+                                <li><span class="edu-diamond" aria-hidden="true">◇</span><span>Affiliated to Savitribai Phule Pune University</span></li>
+                                <li><span class="edu-diamond" aria-hidden="true">◇</span><span>Final examination — October 2025</span></li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Work Section: 3D stacking cards -->
+            <section id="work" aria-label="Work">
+                <div class="section-grid section-grid--light" aria-hidden="true">
+                    <div class="section-grid-base"></div>
+                </div>
+                <div class="work-container">
+                    <header class="work-head">
+                        <div class="work-label">✦ SELECTED WORK</div>
+                        <h2 class="site-title work-heading">Work <span class="work-count">(04)</span></h2>
+                        <p class="work-intro">Automations, AI tools and interfaces. Things I've shipped and things I'm building right now.</p>
+                    </header>
+
+                    <div class="work-stack">
+
+                        <!-- ═══ 01 · REAL PROJECT ═══ -->
+                        <article class="work-card work-card--ink">
+                            <div class="work-card-inner">
+                                <div class="work-card-info">
+                                    <div class="work-card-top">
+                                        <span class="work-card-index">01</span>
+                                        <span class="work-status work-status--live">Beta</span>
+                                    </div>
+                                    <h3 class="site-title work-card-title">Comment<br>to DM</h3>
+                                    <p class="work-card-desc">Instagram automation that turns post comments into instant DMs through the official Meta API. Keyword triggers, tracked links and a follow gate.</p>
+                                    <ul class="work-card-tags">
+                                        <li>Next.js</li><li>Prisma + Postgres</li><li>BullMQ / Redis</li><li>Meta API</li>
+                                    </ul>
+                                    <a class="work-card-cta" href="https://github.com/captaincpr9-bot/cmntToDm" target="_blank" rel="noopener noreferrer">View project <span aria-hidden="true">&rarr;</span></a>
+                                </div>
+                                <a class="work-card-media" href="https://github.com/captaincpr9-bot/cmntToDm" target="_blank" rel="noopener noreferrer" aria-label="Open Comment to DM">
+                                    <div class="work-card-browser" aria-hidden="true"><i></i><i></i><i></i></div>
+                                    <picture><source srcset="work/cmnt-to-dm.webp" type="image/webp"><img src="work/cmnt-to-dm.jpg" alt="Comment to DM landing page" loading="lazy" decoding="async" width="1364" height="648"></picture>
+                                </a>
+                                <div class="work-card-shade" aria-hidden="true"></div>
+                            </div>
+                        </article>
+
+                        <!-- ═══ 02 · SAMPLE (delete this whole <article> later) ═══ -->
+                        <article class="work-card work-card--red" data-sample>
+                            <div class="work-card-inner">
+                                <div class="work-card-info">
+                                    <div class="work-card-top">
+                                        <span class="work-card-index">02</span>
+                                        <span class="work-status work-status--muted">In build</span>
+                                    </div>
+                                    <h3 class="site-title work-card-title">Clip<br>Generator</h3>
+                                    <p class="work-card-desc">AI tool that watches long gameplay and cuts the best moments into ready-to-post highlight clips.</p>
+                                    <ul class="work-card-tags">
+                                        <li>Python</li><li>FFmpeg</li><li>OpenRouter</li><li>React</li>
+                                    </ul>
+                                    <a class="work-card-cta" href="#contact">Coming soon <span aria-hidden="true">&rarr;</span></a>
+                                </div>
+                                <a class="work-card-media" href="#contact" aria-label="Clip Generator preview">
+                                    <div class="work-card-browser" aria-hidden="true"><i></i><i></i><i></i></div>
+                                    <picture><source srcset="work/sample-clips.webp" type="image/webp"><img src="work/sample-clips.jpg" alt="Clip Generator interface preview" loading="lazy" decoding="async" width="1312" height="816"></picture>
+                                </a>
+                                <div class="work-card-shade" aria-hidden="true"></div>
+                            </div>
+                        </article>
+
+                        <!-- ═══ 03 · SAMPLE (delete this whole <article> later) ═══ -->
+                        <article class="work-card work-card--paper" data-sample>
+                            <div class="work-card-inner">
+                                <div class="work-card-info">
+                                    <div class="work-card-top">
+                                        <span class="work-card-index">03</span>
+                                        <span class="work-status work-status--muted">Sample</span>
+                                    </div>
+                                    <h3 class="site-title work-card-title">Flow<br>Pilot</h3>
+                                    <p class="work-card-desc">n8n workflow suite that reads inbound email, drafts AI replies and pushes leads to a CRM without anyone touching it.</p>
+                                    <ul class="work-card-tags">
+                                        <li>n8n</li><li>Gmail API</li><li>Supabase</li><li>AI agents</li>
+                                    </ul>
+                                    <a class="work-card-cta" href="#contact">Case study <span aria-hidden="true">&rarr;</span></a>
+                                </div>
+                                <a class="work-card-media" href="#contact" aria-label="Flow Pilot preview">
+                                    <div class="work-card-browser" aria-hidden="true"><i></i><i></i><i></i></div>
+                                    <picture><source srcset="work/sample-flow.webp" type="image/webp"><img src="work/sample-flow.jpg" alt="Flow Pilot workflow editor preview" loading="lazy" decoding="async" width="1312" height="816"></picture>
+                                </a>
+                                <div class="work-card-shade" aria-hidden="true"></div>
+                            </div>
+                        </article>
+
+                        <!-- ═══ 04 · SAMPLE (delete this whole <article> later) ═══ -->
+                        <article class="work-card work-card--green" data-sample>
+                            <div class="work-card-inner">
+                                <div class="work-card-info">
+                                    <div class="work-card-top">
+                                        <span class="work-card-index">04</span>
+                                        <span class="work-status work-status--muted">Sample</span>
+                                    </div>
+                                    <h3 class="site-title work-card-title">Nod<br>Agent</h3>
+                                    <p class="work-card-desc">AI assistant trained on your own docs. Answers customers in chat and hands hard questions to a human.</p>
+                                    <ul class="work-card-tags">
+                                        <li>Next.js</li><li>RAG</li><li>Supabase</li><li>Vercel</li>
+                                    </ul>
+                                    <a class="work-card-cta" href="#contact">Case study <span aria-hidden="true">&rarr;</span></a>
+                                </div>
+                                <a class="work-card-media" href="#contact" aria-label="Nod Agent preview">
+                                    <div class="work-card-browser" aria-hidden="true"><i></i><i></i><i></i></div>
+                                    <picture><source srcset="work/sample-agent.webp" type="image/webp"><img src="work/sample-agent.jpg" alt="Nod Agent chat interface preview" loading="lazy" decoding="async" width="1312" height="816"></picture>
+                                </a>
+                                <div class="work-card-shade" aria-hidden="true"></div>
+                            </div>
+                        </article>
+
+                    </div>
+                </div>
+            </section>
+
+            <!-- ═══ HOW I WORK: live n8n-style workflow ═══
+                 Edit the steps in the <ol class="pw-steps"> list below; the canvas panel reads from it.
+                 Node labels on the canvas are in the .pw-node blocks. -->
+            <section id="process" aria-label="How I work">
+                <div class="section-grid section-grid--light" aria-hidden="true">
+                    <div class="section-grid-base"></div>
+                </div>
+                <div class="pw-container">
+                    <header class="pw-head">
+                        <div class="pw-label">✦ HOW I WORK</div>
+                        <h2 class="site-title pw-heading">How I <span class="pw-heading-accent">work</span></h2>
+                        <p class="pw-intro">One workflow, six nodes, about three weeks from first call to live product. Scroll to run it, or tap a node.</p>
+                    </header>
+
+                    <!-- DESKTOP: horizontal track. Panels and rail are built by script.js
+                         from the <ol class="pw-steps"> list below (edit content there). -->
+                    <div class="pw-stage pw-h">
+                        <div class="pw-h-bar">
+                            <span class="pw-file"><i class="pw-file-dot"></i>idea-to-live.json</span>
+                            <span class="pw-status"><i class="pw-status-dot"></i><span class="pw-status-text">Running</span></span>
+                            <span class="pw-counter"><span class="pw-total">~3 weeks</span>Step <b class="pw-counter-n">1</b>/6</span>
+                        </div>
+                        <div class="pw-h-viewport">
+                            <div class="pw-h-track"></div>
+                        </div>
+                        <div class="pw-h-rail" role="group" aria-label="Jump to a step">
+                            <div class="pw-h-line" aria-hidden="true"><span class="pw-h-fill"></span><span class="pw-h-pulse"></span></div>
+                        </div>
+                    </div>
+
+                    <!-- Steps: the source of truth (shown as a timeline on phones) -->
+                    <ol class="pw-steps">
+                        <li class="pw-step" data-step="0">
+                            <span class="pw-step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
+                            <div class="pw-step-body">
+                                <div class="pw-step-meta"><span class="pw-step-num">01</span><span class="pw-step-time">Day 1</span></div>
+                                <h3 class="pw-step-title site-title">Brief</h3>
+                                <p class="pw-step-desc">We talk. You tell me the goal, I ask the awkward questions, and we agree on what "done" looks like.</p>
+                                <div class="pw-step-row"><span class="pw-step-k">You get</span><span>One-page brief · Timeline &amp; quote</span></div>
+                                <div class="pw-step-tools"><span>Google Meet</span><span>Notion</span></div>
+                                <p class="pw-step-outcome">You know exactly what you're getting, by when, and for how much.</p>
+                                <!-- Add a proof link: <a class="pw-step-example" href="YOUR-LINK" target="_blank" rel="noopener">See an example →</a> -->
+                            </div>
+                        </li>
+                        <li class="pw-step" data-step="1">
+                            <span class="pw-step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
+                            <div class="pw-step-body">
+                                <div class="pw-step-meta"><span class="pw-step-num">02</span><span class="pw-step-time">Days 2–3</span></div>
+                                <h3 class="pw-step-title site-title">Research</h3>
+                                <p class="pw-step-desc">I study your users, competitors and references so nothing on the page is a guess.</p>
+                                <div class="pw-step-row"><span class="pw-step-k">You get</span><span>Moodboard · Sitemap &amp; user flow</span></div>
+                                <div class="pw-step-tools"><span>Figma</span><span>Pinterest</span></div>
+                                <p class="pw-step-outcome">Every design decision is backed by your users, not my taste.</p>
+                                <!-- Add a proof link: <a class="pw-step-example" href="YOUR-LINK" target="_blank" rel="noopener">See an example →</a> -->
+                            </div>
+                        </li>
+                        <li class="pw-step" data-step="2">
+                            <span class="pw-step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><circle cx="11" cy="11" r="2"/></svg></span>
+                            <div class="pw-step-body">
+                                <div class="pw-step-meta"><span class="pw-step-num">03</span><span class="pw-step-time">Days 4–7</span></div>
+                                <h3 class="pw-step-title site-title">Design</h3>
+                                <p class="pw-step-desc">Wireframes first, then pixel-perfect screens with the motion planned in from day one.</p>
+                                <div class="pw-step-row"><span class="pw-step-k">You get</span><span>Figma file · Clickable prototype</span></div>
+                                <div class="pw-step-tools"><span>Figma</span><span>Spline</span></div>
+                                <p class="pw-step-outcome">You click through the whole thing before a line of code is written.</p>
+                                <!-- Add a proof link: <a class="pw-step-example" href="YOUR-LINK" target="_blank" rel="noopener">See an example →</a> -->
+                            </div>
+                        </li>
+                        <li class="pw-step" data-step="3">
+                            <span class="pw-step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>
+                            <div class="pw-step-body">
+                                <div class="pw-step-meta"><span class="pw-step-num">04</span><span class="pw-step-time">Days 8–14</span></div>
+                                <h3 class="pw-step-title site-title">Build</h3>
+                                <p class="pw-step-desc">Clean, fast code. Animations that still feel smooth on a cheap phone.</p>
+                                <div class="pw-step-row"><span class="pw-step-k">You get</span><span>Responsive site / app · Staging link</span></div>
+                                <div class="pw-step-tools"><span>Next.js</span><span>GSAP</span><span>Tailwind</span></div>
+                                <p class="pw-step-outcome">A fast site you can open on your phone and share with your team.</p>
+                                <a class="pw-step-example" href="#work">See an example →</a>
+                            </div>
+                        </li>
+                        <li class="pw-step" data-step="4">
+                            <span class="pw-step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span>
+                            <div class="pw-step-body">
+                                <div class="pw-step-meta"><span class="pw-step-num">05</span><span class="pw-step-opt">Optional</span><span class="pw-step-time">Days 15–18</span></div>
+                                <h3 class="pw-step-title site-title">Automate</h3>
+                                <p class="pw-step-desc">If it helps your business: AI agents and n8n flows that take the boring, repetitive work off your plate.</p>
+                                <div class="pw-step-row"><span class="pw-step-k">You get</span><span>Working automations · Setup docs</span></div>
+                                <div class="pw-step-tools"><span>n8n</span><span>OpenRouter</span><span>Supabase</span></div>
+                                <p class="pw-step-outcome">Hours of manual work a week, handled automatically.</p>
+                                <a class="pw-step-example" href="#work">See an example →</a>
+                            </div>
+                        </li>
+                        <li class="pw-step" data-step="5">
+                            <span class="pw-step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg></span>
+                            <div class="pw-step-body">
+                                <div class="pw-step-meta"><span class="pw-step-num">06</span><span class="pw-step-time">Days 19–21 · Live ✓</span></div>
+                                <h3 class="pw-step-title site-title">Launch</h3>
+                                <p class="pw-step-desc">Deploy, test, hand over. Then I stick around for 30 days of fixes and improvements.</p>
+                                <div class="pw-step-row"><span class="pw-step-k">You get</span><span>Live product · Handoff call</span></div>
+                                <div class="pw-step-tools"><span>Vercel</span><span>Render</span><span>UptimeRobot</span></div>
+                                <p class="pw-step-outcome">Your site is live, monitored 24/7, and I'm on call.</p>
+                                <!-- Add a proof link: <a class="pw-step-example" href="YOUR-LINK" target="_blank" rel="noopener">See an example →</a> -->
+                                <a class="pw-cta" href="#contact"><span>Start your brief</span><span class="pw-cta-arrow" aria-hidden="true">→</span></a>
+                            </div>
+                        </li>
+                    </ol>
+                </div>
+
+                <div class="pw-promise" aria-label="What you can expect">
+                    <div class="pw-promise-track"><span>Smooth on a cheap phone</span><i>✦</i><span>Weekly progress updates</span><i>✦</i><span>2 rounds of revisions</span><i>✦</i><span>Fixed quote, no surprises</span><i>✦</i><span>You own all the code</span><i>✦</i><span>30 days of fixes after launch</span><i>✦</i><span>Smooth on a cheap phone</span><i>✦</i><span>Weekly progress updates</span><i>✦</i><span>2 rounds of revisions</span><i>✦</i><span>Fixed quote, no surprises</span><i>✦</i><span>You own all the code</span><i>✦</i><span>30 days of fixes after launch</span><i>✦</i><span>Smooth on a cheap phone</span><i>✦</i><span>Weekly progress updates</span><i>✦</i><span>2 rounds of revisions</span><i>✦</i><span>Fixed quote, no surprises</span><i>✦</i><span>You own all the code</span><i>✦</i><span>30 days of fixes after launch</span><i>✦</i><span>Smooth on a cheap phone</span><i>✦</i><span>Weekly progress updates</span><i>✦</i><span>2 rounds of revisions</span><i>✦</i><span>Fixed quote, no surprises</span><i>✦</i><span>You own all the code</span><i>✦</i><span>30 days of fixes after launch</span><i>✦</i></div>
+                </div>
+            </section>
+
+            <!-- ═══ CONTACT: premium / awwwards style ═══ -->
+            <section id="contact" class="ct" aria-label="Contact">
+                <div class="section-grid section-grid--light" aria-hidden="true">
+                    <div class="section-grid-base"></div>
+                </div>
+                <div class="ct-glow" aria-hidden="true"></div>
+
+                <!-- Top status bar -->
+                <div class="ct-top ct-reveal">
+                    <span class="ct-status"><i class="ct-dot"></i>Available for freelance &amp; full-time</span>
+                    <span class="ct-time">Pune, IN · <span id="ct-clock">--:--:--</span> IST</span>
+                    <span class="ct-reply">Usually replies within 24h</span>
+                </div>
+
+                <!-- Giant velocity marquee -->
+                <h2 class="ct-sr">Let's talk</h2>
+                <div class="ct-marquee" aria-hidden="true">
+                    <div class="ct-mq-track"><div class="ct-mq-group"><span class="ct-mq-word">Let's talk</span><span class="ct-mq-star"><svg viewBox="0 0 24 24"><path d="M12 1Q13.6 10.4 23 12Q13.6 13.6 12 23Q10.4 13.6 1 12Q10.4 10.4 12 1Z" fill="currentColor"/></svg></span><span class="ct-mq-word ct-mq-word--outline">Let's talk</span><span class="ct-mq-star"><svg viewBox="0 0 24 24"><path d="M12 1Q13.6 10.4 23 12Q13.6 13.6 12 23Q10.4 13.6 1 12Q10.4 10.4 12 1Z" fill="currentColor"/></svg></span><span class="ct-mq-word">Let's talk</span><span class="ct-mq-star"><svg viewBox="0 0 24 24"><path d="M12 1Q13.6 10.4 23 12Q13.6 13.6 12 23Q10.4 13.6 1 12Q10.4 10.4 12 1Z" fill="currentColor"/></svg></span><span class="ct-mq-word ct-mq-word--outline">Let's talk</span><span class="ct-mq-star"><svg viewBox="0 0 24 24"><path d="M12 1Q13.6 10.4 23 12Q13.6 13.6 12 23Q10.4 13.6 1 12Q10.4 10.4 12 1Z" fill="currentColor"/></svg></span><span class="ct-mq-word">Let's talk</span><span class="ct-mq-star"><svg viewBox="0 0 24 24"><path d="M12 1Q13.6 10.4 23 12Q13.6 13.6 12 23Q10.4 13.6 1 12Q10.4 10.4 12 1Z" fill="currentColor"/></svg></span><span class="ct-mq-word ct-mq-word--outline">Let's talk</span><span class="ct-mq-star"><svg viewBox="0 0 24 24"><path d="M12 1Q13.6 10.4 23 12Q13.6 13.6 12 23Q10.4 13.6 1 12Q10.4 10.4 12 1Z" fill="currentColor"/></svg></span></div><div class="ct-mq-group" aria-hidden="true"><span class="ct-mq-word">Let's talk</span><span class="ct-mq-star"><svg viewBox="0 0 24 24"><path d="M12 1Q13.6 10.4 23 12Q13.6 13.6 12 23Q10.4 13.6 1 12Q10.4 10.4 12 1Z" fill="currentColor"/></svg></span><span class="ct-mq-word ct-mq-word--outline">Let's talk</span><span class="ct-mq-star"><svg viewBox="0 0 24 24"><path d="M12 1Q13.6 10.4 23 12Q13.6 13.6 12 23Q10.4 13.6 1 12Q10.4 10.4 12 1Z" fill="currentColor"/></svg></span><span class="ct-mq-word">Let's talk</span><span class="ct-mq-star"><svg viewBox="0 0 24 24"><path d="M12 1Q13.6 10.4 23 12Q13.6 13.6 12 23Q10.4 13.6 1 12Q10.4 10.4 12 1Z" fill="currentColor"/></svg></span><span class="ct-mq-word ct-mq-word--outline">Let's talk</span><span class="ct-mq-star"><svg viewBox="0 0 24 24"><path d="M12 1Q13.6 10.4 23 12Q13.6 13.6 12 23Q10.4 13.6 1 12Q10.4 10.4 12 1Z" fill="currentColor"/></svg></span><span class="ct-mq-word">Let's talk</span><span class="ct-mq-star"><svg viewBox="0 0 24 24"><path d="M12 1Q13.6 10.4 23 12Q13.6 13.6 12 23Q10.4 13.6 1 12Q10.4 10.4 12 1Z" fill="currentColor"/></svg></span><span class="ct-mq-word ct-mq-word--outline">Let's talk</span><span class="ct-mq-star"><svg viewBox="0 0 24 24"><path d="M12 1Q13.6 10.4 23 12Q13.6 13.6 12 23Q10.4 13.6 1 12Q10.4 10.4 12 1Z" fill="currentColor"/></svg></span></div></div>
+                </div>
+
+                <div class="ct-main">
+                    <!-- Left: pitch + copy-email orb -->
+                    <div class="ct-left">
+                        <p class="ct-lead ct-reveal">Got an idea, a product, or a workflow that eats your week? I design interfaces and build AI automations that actually ship.</p>
+
+                        <div class="ct-orb-row ct-reveal">
+                            <button type="button" class="ct-orb" id="ct-orb" data-email="mueedshaikh3417@gmail.com" aria-label="Copy email address">
+                                <svg class="ct-orb-ring" viewBox="0 0 200 200" aria-hidden="true">
+                                    <defs><path id="ct-orb-circle" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"></path></defs>
+                                    <text><textPath href="#ct-orb-circle">SAY HELLO ✦ SAY HELLO ✦ SAY HELLO ✦ </textPath></text>
+                                </svg>
+                                <span class="ct-orb-core">
+                                    <span class="ct-orb-label ct-orb-label--idle">Copy<br>email</span>
+                                    <span class="ct-orb-label ct-orb-label--done">Copied!</span>
+                                </span>
+                            </button>
+                            <a class="ct-email" href="mailto:mueedshaikh3417@gmail.com">
+                                <span class="ct-email-kicker">Or write directly</span>
+                                <span class="ct-email-text">mueedshaikh3417@gmail.com</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right: sentence-style form (3 fields) -->
+                    <div class="ct-right ct-reveal">
+                        <span class="ct-form-kicker">✦ Start a project</span>
+                        <form id="ct-form" class="ct-form" novalidate>
+                            <p class="ct-sentence">
+                                Hi Mohid, my name is
+                                <input class="ct-input" type="text" name="name" placeholder="your name" autocomplete="name" required aria-label="Your name">
+                                and I'd love help with
+                                <span class="ct-nowrap"><input class="ct-input" type="text" name="project" placeholder="a site / automation" required aria-label="What you need">.</span>
+                                Reach me at
+                                <input class="ct-input" type="email" name="email" placeholder="you@email.com" autocomplete="email" required aria-label="Your email">
+                            </p>
+                            <div class="ct-form-actions">
+                                <button type="submit" class="ct-send" id="ct-send">
+                                    <span class="ct-send-roll"><span>Send it</span><span>Send it</span></span>
+                                    <span class="ct-send-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></span>
+                                </button>
+                                <p class="ct-form-note" id="ct-form-note" aria-live="polite"></p>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Socials -->
+                <nav class="ct-socials" aria-label="Social links">
+                        <a class="ct-social" data-preview="social/github.jpg" href="https://github.com/mohidShaikh786" target="_blank" rel="noopener noreferrer">
+                            <span class="ct-social-index">01</span>
+                            <span class="ct-social-name"><span class="ct-flip" data-text="GitHub">GitHub</span></span>
+                            <span class="ct-social-handle">mohidShaikh786</span>
+                            <span class="ct-social-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></span>
+                        </a>
+                        <a class="ct-social" data-preview="social/linkedin.jpg" href="https://www.linkedin.com/in/mohid-shaikh-dev" target="_blank" rel="noopener noreferrer">
+                            <span class="ct-social-index">02</span>
+                            <span class="ct-social-name"><span class="ct-flip" data-text="LinkedIn">LinkedIn</span></span>
+                            <span class="ct-social-handle">/in/mohid-shaikh-dev</span>
+                            <span class="ct-social-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></span>
+                        </a>
+                        <a class="ct-social" data-preview="social/instagram.jpg" href="https://www.instagram.com/mohid_shaikh.dev/" target="_blank" rel="noopener noreferrer">
+                            <span class="ct-social-index">03</span>
+                            <span class="ct-social-name"><span class="ct-flip" data-text="Instagram">Instagram</span></span>
+                            <span class="ct-social-handle">@mohid_shaikh.dev</span>
+                            <span class="ct-social-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></span>
+                        </a>
+                        <a class="ct-social" data-preview="social/x.jpg" href="https://x.com/MohidShaikh3417" target="_blank" rel="noopener noreferrer">
+                            <span class="ct-social-index">04</span>
+                            <span class="ct-social-name"><span class="ct-flip" data-text="Twitter / X">Twitter / X</span></span>
+                            <span class="ct-social-handle">@MohidShaikh3417</span>
+                            <span class="ct-social-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></span>
+                        </a>
+                        <!-- UPDATE: real profiles added; Dribbble removed (no account) -->
+                </nav>
+
+                <!-- Hover preview that follows the cursor over the social rows.
+                     Swap the images in /social for real screenshots of your pages. -->
+                <div class="ct-preview" aria-hidden="true">
+                    <div class="ct-preview-inner">
+                        <picture><source srcset="social/github.webp" type="image/webp"><img src="social/github.jpg" alt="" data-for="social/github.jpg" width="1440" height="960" loading="lazy" decoding="async"></picture>
+                        <picture><source srcset="social/linkedin.webp" type="image/webp"><img src="social/linkedin.jpg" alt="" data-for="social/linkedin.jpg" width="1440" height="960" loading="lazy" decoding="async"></picture>
+                        <picture><source srcset="social/instagram.webp" type="image/webp"><img src="social/instagram.jpg" alt="" data-for="social/instagram.jpg" width="1440" height="960" loading="lazy" decoding="async"></picture>
+                        <picture><source srcset="social/x.webp" type="image/webp"><img src="social/x.jpg" alt="" data-for="social/x.jpg" width="1440" height="960" loading="lazy" decoding="async"></picture>
+                    </div>
+                </div>
+
+                <!-- Footer curtain -->
+                <footer class="ct-footer">
+                    <div class="ct-bigname site-title" aria-label="Mohid Shaikh">Mohid Shaikh</div>
+                    <div class="ct-footer-bar">
+                        <span>&copy; 2026 Mohid Shaikh</span>
+                        <span>Designed &amp; built by me</span>
+                        <a href="#home" id="contact-btt-link" class="footer-btt-link ct-btt">
+                            <span>Back to top</span>
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline></svg>
+                        </a>
+                    </div>
+                </footer>
+            </section>
+    </div>
+
+    <!-- Fullscreen Menu Overlay -->
+    <div id="menu-overlay" aria-hidden="true">
+        <button id="menu-close-btn" class="menu-close-btn" aria-label="Close menu">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+        </button>
+        <nav class="menu-nav">
+            <a href="#home" class="menu-link" data-index="01">
+                <span class="menu-link-mask"><span class="menu-link-text">Home</span></span>
+            </a>
+            <a href="#about" class="menu-link" data-index="02">
+                <span class="menu-link-mask"><span class="menu-link-text">About</span></span>
+            </a>
+            <a href="#work" class="menu-link" data-index="03">
+                <span class="menu-link-mask"><span class="menu-link-text">Work</span></span>
+            </a>
+            <a href="#contact" class="menu-link" data-index="04">
+                <span class="menu-link-mask"><span class="menu-link-text">Contact</span></span>
+            </a>
+        </nav>
+        <div class="menu-footer">
+            <div class="menu-footer-col">
+                <span class="menu-footer-label">SOCIALS</span>
+                <div class="menu-footer-links">
+                    <!-- UPDATE: real profile links -->
+                    <a href="https://github.com/mohidShaikh786" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a href="https://www.linkedin.com/in/mohid-shaikh-dev" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="https://www.instagram.com/mohid_shaikh.dev/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    <a href="https://x.com/MohidShaikh3417" target="_blank" rel="noopener noreferrer">Twitter / X</a>
+                </div>
+            </div>
+            <div class="menu-footer-col">
+                <span class="menu-footer-label">LOCATION</span>
+                <span class="menu-footer-value">Bhigwan, Pune</span>
+            </div>
+            <div class="menu-footer-col">
+                <span class="menu-footer-label">STATUS</span>
+                <span class="menu-footer-value menu-status"><span class="menu-status-dot"></span> Open to work</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Transition Screen (vertical slide-up interstitial) -->
+    <div id="transition-screen" aria-hidden="true">
+        <span id="transition-title"></span>
+    </div>
+
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script defer src="ScrollTrigger.min.js"></script>
+    <script defer src="lenis.min.js"></script>
+    <script defer src="script.js"></script>
+</body>
+
+</html>
