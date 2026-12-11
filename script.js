@@ -3059,7 +3059,7 @@ const CONTACT_CONFIG = {
     email: "mueedshaikh3417@gmail.com",
     // Paste a Formspree / Getform endpoint here to receive messages directly,
     // e.g. "https://formspree.io/f/abcdwxyz". Left empty = opens the visitor's email app.
-    formEndpoint: "",
+    formEndpoint: "https://formspree.io/f/mqpbplej",
     timeZone: "Asia/Kolkata"
 };
 
@@ -3238,6 +3238,8 @@ function initContactSection() {
                 project: form.elements.project.value.trim(),
                 email: form.elements.email.value.trim()
             };
+            data._replyto = data.email;
+            data._subject = "Portfolio enquiry from " + data.name;
 
             if (CONTACT_CONFIG.formEndpoint) {
                 sendBtn.disabled = true;
